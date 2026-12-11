@@ -76,5 +76,8 @@ Aspiring Full‑Stack Software Developer focused on building clean, well-documen
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ratanmanisingh&theme=radical&hide_border=false" alt="ratanmanisingh GitHub Streak" />
 </p> 
 
+### 🌐 3D Contribution Graph
+<img src="https://raw.githubusercontent.com/ratanmanisingh/ratanmanisingh/main/profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution graph for ratanmanisingh" />
+
 ### 🐍 GitHub Contribution
 <img src="https://raw.githubusercontent.com/ratanmanisingh/ratanmanisingh/output/snake.svg" alt="Snake animation" />
